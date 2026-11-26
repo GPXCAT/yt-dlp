@@ -1,6 +1,6 @@
 # yt-dlp Docker 自動建置
 
-GitHub Actions 每小時檢查 yt-dlp 官方最新正式版（https://github.com/yt-dlp/yt-dlp/releases）。若 Docker Hub 還沒有對應版本，便自動建置並推送 `jscat/yt-dlp:YYYY.MM.DD`，成功後再更新 `jscat/yt-dlp:latest`，最後通知 Discord。無新版本則不建置、不通知。
+GitHub Actions 每小時檢查 yt-dlp 官方最新正式版(https://github.com/yt-dlp/yt-dlp/releases)。若 Docker Hub 還沒有對應版本，便自動建置並推送 `jscat/yt-dlp:YYYY.MM.DD`，成功後再更新 `jscat/yt-dlp:latest`，最後通知 Discord。無新版本則不建置、不通知。
 
 ## 設定
 
